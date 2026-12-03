@@ -87,6 +87,10 @@ experiences: [
         ],
       },
       training: { fr: [], en: [] },
+        env: {
+        fr: 'chaîne du froid, norme de sécurité et hygiène',
+        en: 'cold chain, safety and hygiene standards',
+      },
     },
   },
   {
