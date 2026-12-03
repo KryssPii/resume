@@ -60,6 +60,35 @@ export const resumeConfig: ResumeConfig = {
     },
   ],
 experiences: [
+    {
+    id: 'COOP',
+    company: { fr: 'COOP', en: 'COOP' },
+    role: { fr: 'cariste', en: 'forklift driver' },
+    type: { fr: 'Contrat de durée indeterminée', en: 'Permanent contract' },
+    period: { fr: 'mars 2026 - actuelle', en: 'March 2026 - present' },
+    description: {
+      fr: 'expedition de marchandise.',
+      en: 'shipment of goods.',
+    },
+    techs: [],
+    details: {
+      context: {
+        fr: 'Envoie et chargement de la marchandise dans les remorques poids lourds.',
+        en: 'dispatch and loading of goods into heavy-duty trailers.',
+      },
+      tasks: {
+        fr: [
+          'Organisation et répartition.',
+          'Transport de marchandise réfrigérée.',
+        ],
+        en: [
+          'Organization and distribution.',
+          'Transport of refrigerated goods..',
+        ],
+      },
+      training: { fr: [], en: [] },
+    },
+  },
   {
     id: 'ville-lausanne',
     company: { fr: 'Service de la petite enfance, Ville de Lausanne', en: 'Early Childhood Service, City of Lausanne' },
@@ -95,6 +124,7 @@ experiences: [
       },
     },
   },
+
   {
     id: 'protectas',
     company: { fr: 'Protectas SA', en: 'Protectas SA' },
